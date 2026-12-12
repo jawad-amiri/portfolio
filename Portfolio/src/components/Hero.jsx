@@ -1,157 +1,36 @@
 import { motion } from "framer-motion";
-import { Download, Code2, ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Download, Sparkles } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 export default function Hero() {
   return (
-    <section
-      id="home"
-      className="min-h-screen flex items-center pt-24 px-6"
-      aria-labelledby="hero-heading"
-    >
-      <div className="max-w-7xl mx-auto w-full grid md:grid-cols-2 gap-16 items-center">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: "easeOut" }}
-        >
-          <motion.p
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5, delay: 0.2, ease: "easeOut" }}
-            className="text-[#38BDB2] font-medium tracking-widest uppercase text-sm mb-5"
-          >
-            Hello, I'm
-          </motion.p>
-
-          <motion.h1
-            id="hero-heading"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.3, ease: "easeOut" }}
-            className="text-5xl md:text-7xl font-bold leading-tight mb-6"
-          >
-            Jawad
-            <span className="text-[#38BDB2]"> Amiri</span>
-          </motion.h1>
-
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.4, ease: "easeOut" }}
-            className="text-2xl md:text-3xl text-gray-300 font-medium mb-6"
-          >
-            Full-Stack Developer
-          </motion.h2>
-
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.5, ease: "easeOut" }}
-            className="text-gray-400 leading-8 text-lg max-w-xl mb-9"
-          >
-            A Computer Engineering graduate passionate about building
-            modern web applications and practical software solutions
-            using React, Node.js, Express.js, and PostgreSQL.
-          </motion.p>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.6, ease: "easeOut" }}
-            className="flex flex-wrap gap-4"
-          >
-            <a
-              href="#projects"
-              className="flex items-center gap-2 bg-[#38BDB2] text-[#0B1120] px-6 py-3 rounded-lg font-semibold hover:bg-[#2da99f] transition focus:outline-none focus:ring-2 focus:ring-[#38BDB2] focus:ring-offset-2 focus:ring-offset-[#0B1120]"
-            >
-              View My Projects
-              <ArrowUpRight size={18} />
-            </a>
-
-            <a
-              href="/Jawad-Amiri-CV.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 border border-white/20 px-6 py-3 rounded-lg font-semibold hover:border-[#38BDB2] hover:text-[#38BDB2] transition focus:outline-none focus:ring-2 focus:ring-[#38BDB2] focus:ring-offset-2 focus:ring-offset-[#0B1120]"
-            >
-              Download CV
-              <Download size={18} />
-            </a>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.7, ease: "easeOut" }}
-            className="flex items-center gap-6 mt-12"
-          >
-            <a
-              href="https://github.com/jawad-amiri"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-400 hover:text-[#38BDB2] transition focus:outline-none focus:ring-2 focus:ring-[#38BDB2] focus:ring-offset-2 focus:ring-offset-[#0B1120] rounded-full p-2"
-              aria-label="GitHub"
-            >
-              <FaGithub size={23} />
-            </a>
-
-            <a
-              href="https://linkedin.com/in/jawad-amiri"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-400 hover:text-[#38BDB2] transition focus:outline-none focus:ring-2 focus:ring-[#38BDB2] focus:ring-offset-2 focus:ring-offset-[#0B1120] rounded-full p-2"
-              aria-label="LinkedIn"
-            >
-              <FaLinkedin size={23} />
-            </a>
-
-            <a
-              href="https://github.com/jawad-amiri"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-400 hover:text-[#38BDB2] transition focus:outline-none focus:ring-2 focus:ring-[#38BDB2] focus:ring-offset-2 focus:ring-offset-[#0B1120] rounded-full p-2"
-              aria-label="Contact Jawad on GitHub"
-            >
-              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                <polyline points="22,6 12,13 2,6" />
-              </svg>
-            </a>
-          </motion.div>
+    <section id="home" className="grain relative overflow-hidden px-6 pt-32 pb-20 md:pt-40 md:pb-28" aria-labelledby="hero-heading">
+      <div className="absolute -right-40 -top-40 h-[32rem] w-[32rem] rounded-full bg-[#72f1d1]/10 blur-3xl" />
+      <div className="absolute -left-40 bottom-0 h-80 w-80 rounded-full bg-[#ff8b6b]/10 blur-3xl" />
+      <div className="relative mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.15fr_.85fr]">
+        <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .7 }}>
+          <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-[#72f1d1]/25 bg-[#72f1d1]/5 px-4 py-2 text-sm text-[#b9fff0]"><Sparkles size={15} /> Available for junior opportunities</div>
+          <p className="section-kicker mb-4">Hello, I&apos;m</p>
+          <h1 id="hero-heading" className="max-w-4xl text-6xl font-black leading-[.92] tracking-[-.06em] md:text-8xl">Jawad <span className="text-[#72f1d1]">Amiri.</span></h1>
+          <p className="mt-8 max-w-2xl text-2xl font-medium leading-tight text-slate-200 md:text-3xl">Computer Engineering graduate &amp; <span className="text-[#ffab91]">Junior Full-Stack Developer.</span></p>
+          <p className="mt-6 max-w-xl text-base leading-8 text-slate-400">I build practical, user-friendly web applications with React, Node.js, Express.js, and PostgreSQL.</p>
+          <div className="mt-9 flex flex-wrap gap-4">
+            <a href="#projects" className="inline-flex items-center gap-2 rounded-xl bg-[#72f1d1] px-6 py-3.5 font-bold text-[#080b16] transition hover:-translate-y-1 hover:bg-[#a1ffe9]">Explore my work <ArrowUpRight size={18} /></a>
+            <a href="/Jawad-Amiri-CV.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-6 py-3.5 font-bold transition hover:-translate-y-1 hover:border-[#72f1d1] hover:text-[#72f1d1]">Download CV <Download size={18} /></a>
+          </div>
+          <div className="mt-10 flex items-center gap-5 text-slate-400">
+            <a href="https://github.com/jawad-amiri" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="transition hover:text-[#72f1d1]"><FaGithub size={21} /></a>
+            <a href="https://linkedin.com/in/jawad-amiri" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="transition hover:text-[#72f1d1]"><FaLinkedin size={21} /></a>
+            <a href="#contact" className="ml-2 inline-flex items-center gap-2 text-sm font-semibold text-slate-300 hover:text-[#72f1d1]">Let&apos;s connect <ArrowDown size={15} /></a>
+          </div>
         </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
-          className="flex justify-center items-center"
-        >
-          <div className="relative w-72 h-72 md:w-96 md:h-96 flex items-center justify-center">
-            <motion.div
-              className="absolute inset-0 rounded-full border border-[#38BDB2]/30"
-              animate={{ rotate: 360 }}
-              transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-            />
-            <motion.div
-              className="absolute inset-5 rounded-full border border-[#F26A4B]/30"
-              animate={{ rotate: -360 }}
-              transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
-            />
-
-            <div className="w-64 h-64 md:w-80 md:h-80 rounded-full bg-gradient-to-br from-[#38BDB2]/20 to-[#F26A4B]/10 flex items-center justify-center">
-              <Code2 size={120} className="text-[#38BDB2]" strokeWidth={1} />
-            </div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.8, ease: "easeOut" }}
-              className="absolute -bottom-3 right-0 bg-[#162033] border border-white/10 px-5 py-3 rounded-xl shadow-xl"
-            >
-              <p className="text-[#38BDB2] font-semibold">Full-Stack Developer</p>
-              <p className="text-gray-400 text-xs mt-1">React • Node.js • PostgreSQL</p>
-            </motion.div>
+        <motion.div initial={{ opacity: 0, scale: .92 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .8, delay: .15 }} className="relative mx-auto w-full max-w-[27rem]">
+          <div className="absolute -inset-5 rounded-[2.5rem] border border-[#72f1d1]/20 rotate-6" />
+          <div className="glass relative flex aspect-[4/5] items-end overflow-hidden rounded-[2.2rem] p-7">
+            <img src="/images/jawad-profile.jpg" alt="Jawad Amiri" className="absolute inset-0 h-full w-full object-cover" onError={(event) => { event.currentTarget.style.display = "none"; }} />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#080b16] via-[#080b16]/20 to-transparent" />
+            <div className="relative"><p className="section-kicker mb-2">Building with purpose</p><p className="text-2xl font-bold">Ideas into interfaces.</p></div>
+            <span className="absolute right-6 top-6 rounded-full bg-[#ff8b6b] px-3 py-1 text-xs font-black text-[#080b16]">01 / 04</span>
           </div>
         </motion.div>
       </div>

@@ -10,7 +10,7 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="py-24 px-6" aria-labelledby="about-heading">
+    <section id="about" className="grain px-6 py-28" aria-labelledby="about-heading">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -25,11 +25,11 @@ export default function About() {
           transition={{ duration: 0.5, delay: 0.1, ease: "easeOut" }}
           className="mb-14"
         >
-          <p className="text-[#38BDB2] uppercase tracking-widest text-sm font-semibold mb-3">
+          <p className="section-kicker mb-3">
             Get to know me
           </p>
-          <h2 id="about-heading" className="text-4xl md:text-5xl font-bold">
-            About <span className="text-[#38BDB2]">Me</span>
+          <h2 id="about-heading" className="text-4xl font-bold tracking-tight md:text-6xl">
+            A little <span className="text-[#72f1d1]">context.</span>
           </h2>
         </motion.div>
 
@@ -38,10 +38,12 @@ export default function About() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.2, ease: "easeOut" }}
-          className="grid md:grid-cols-2 gap-12 items-center"
+          className="grid items-center gap-12 lg:grid-cols-[.9fr_1.1fr]"
         >
-          <div>
-            <h3 className="text-2xl font-semibold mb-6">Computer Engineering Graduate &amp; Developer</h3>
+          <div className="glass rounded-[2rem] p-7 md:p-10">
+            <img src="/images/jawad-secondary.jpg" alt="Jawad Amiri" className="mb-8 hidden max-h-64 w-full rounded-2xl object-cover" onLoad={(event) => { event.currentTarget.classList.remove("hidden"); }} onError={(event) => { event.currentTarget.remove(); }} />
+            <p className="section-kicker mb-4">The person behind the code</p>
+            <h3 className="mb-6 text-2xl font-semibold">Computer Engineering Graduate &amp; Developer</h3>
             <p className="text-gray-400 leading-8 mb-5">
               I am a Computer Engineering graduate from Kabul Polytechnic
               University with a strong interest in web development and
@@ -60,7 +62,7 @@ export default function About() {
           </div>
 
           <motion.div
-            className="grid grid-cols-2 gap-5"
+            className="grid grid-cols-2 gap-4"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-50px" }}
@@ -72,7 +74,7 @@ export default function About() {
                   key={index}
                   variants={{ visible: { opacity: 1, y: 0 }, hidden: { opacity: 0, y: 20 } }}
                   transition={{ delay: index * 0.1 }}
-                  className="bg-[#162033] p-7 rounded-2xl border border-white/5 hover:border-[#38BDB2]/50 transition duration-300"
+                  className="glass rounded-2xl p-6 transition duration-300 hover:-translate-y-1 hover:border-[#72f1d1]/50"
                 >
                   <Icon className={`${stat.color} mb-4`} size={32} />
                   <h4 className="font-semibold text-lg mb-2">{stat.title}</h4>

@@ -39,7 +39,7 @@ const screenshots = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-24 px-6" aria-labelledby="projects-heading">
+    <section id="projects" className="grain px-6 py-28" aria-labelledby="projects-heading">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -54,11 +54,11 @@ export default function Projects() {
           transition={{ duration: 0.5, delay: 0.1, ease: "easeOut" }}
           className="mb-14"
         >
-          <p className="text-[#38BDB2] uppercase tracking-widest text-sm font-semibold mb-3">
+          <p className="section-kicker mb-3">
             My recent work
           </p>
-          <h2 id="projects-heading" className="text-4xl md:text-5xl font-bold">
-            Featured <span className="text-[#38BDB2]">Projects</span>
+          <h2 id="projects-heading" className="text-4xl font-bold tracking-tight md:text-6xl">
+            Selected <span className="text-[#72f1d1]">work.</span>
           </h2>
           <p className="text-gray-400 mt-5 max-w-2xl leading-7">
             A selection of academic and personal projects demonstrating
@@ -71,7 +71,7 @@ export default function Projects() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7, delay: 0.2, ease: "easeOut" }}
-          className="bg-[#162033] rounded-3xl border border-white/10 overflow-hidden"
+          className="glass overflow-hidden rounded-[2rem]"
         >
           <div className="relative group overflow-hidden">
             <motion.img
