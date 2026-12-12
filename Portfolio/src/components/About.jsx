@@ -12,17 +12,17 @@ export default function About() {
   return (
     <section id="about" className="grain px-6 py-28" aria-labelledby="about-heading">
       <motion.div
-        initial={{ opacity: 0, y: 30 }}
+        initial={{ opacity: 0, y: 16 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.7, ease: "easeOut" }}
+        transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         className="max-w-7xl mx-auto"
       >
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 12 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.1, ease: "easeOut" }}
+          transition={{ duration: 0.65, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
           className="mb-14"
         >
           <p className="section-kicker mb-3">
@@ -34,14 +34,14 @@ export default function About() {
         </motion.div>
 
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 12 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5, delay: 0.2, ease: "easeOut" }}
+          transition={{ duration: 0.65, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
           className="grid items-center gap-12 lg:grid-cols-[.9fr_1.1fr]"
         >
           <div className="glass rounded-[2rem] p-7 md:p-10">
-            <img src="/images/jawad-secondary.jpg" alt="Jawad Amiri" className="mb-8 hidden max-h-64 w-full rounded-2xl object-cover" onLoad={(event) => { event.currentTarget.classList.remove("hidden"); }} onError={(event) => { event.currentTarget.remove(); }} />
+            <img src="/images/jawad-secondary.jpg" alt="Jawad Amiri" width="1200" height="800" loading="lazy" decoding="async" className="mb-8 max-h-64 w-full rounded-2xl object-cover" onError={(event) => { event.currentTarget.remove(); }} />
             <p className="section-kicker mb-4">The person behind the code</p>
             <h3 className="mb-6 text-2xl font-semibold">Computer Engineering Graduate &amp; Developer</h3>
             <p className="text-gray-400 leading-8 mb-5">
