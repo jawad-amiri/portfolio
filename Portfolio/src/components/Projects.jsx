@@ -99,12 +99,12 @@ export default function Projects() {
                 <p className="text-[#38BDB2] uppercase tracking-widest text-sm font-semibold mb-3">
                   Full-Stack Web Application
                 </p>
-                <h3 className="text-3xl md:text-4xl font-bold mb-4">LMS-AI</h3>
+                <h3 className="text-3xl md:text-4xl font-bold mb-4">
+                  LMS-AI <span className="sr-only">(Learning Management System with Intelligent Course Recommendation)</span>
+                </h3>
                 <p className="text-gray-400 leading-8 max-w-3xl">
-                  A Learning Management System designed to improve
-                  online learning through course management, video
-                  lessons, student progress tracking, and a rule-based
-                  intelligent course recommendation engine.
+                  A full-stack Learning Management System featuring
+                  rule-based intelligent course recommendations.
                 </p>
               </div>
 
@@ -116,7 +116,7 @@ export default function Projects() {
                   className="flex items-center gap-2 bg-[#38BDB2] text-[#0B1120] px-5 py-3 rounded-lg font-semibold hover:bg-[#2da99f] transition focus:outline-none focus:ring-2 focus:ring-[#38BDB2] focus:ring-offset-2 focus:ring-offset-[#162033]"
                 >
                   <FaGithub size={19} />
-                  GitHub
+                  View on GitHub
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                     <polyline points="15 3 21 3 21 9" />

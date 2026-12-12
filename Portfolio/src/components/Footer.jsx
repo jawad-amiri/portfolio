@@ -15,7 +15,7 @@ export default function Footer() {
         </a>
 
         <p className="text-gray-500 text-sm text-center">
-          © {new Date().getFullYear()} Jawad Amiri. All rights reserved.
+          Copyright {new Date().getFullYear()} Jawad Amiri. All rights reserved.
         </p>
 
         <motion.a
@@ -24,7 +24,7 @@ export default function Footer() {
           whileHover={{ y: -2 }}
           whileTap={{ scale: 0.95 }}
         >
-          Back to top ↑
+          Back to top
         </motion.a>
       </motion.div>
     </footer>

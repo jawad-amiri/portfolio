@@ -33,7 +33,9 @@ export default function Contact() {
         </motion.div>
 
         <motion.a
-          href="mailto:jawad.amiri@example.com"
+          href="https://github.com/jawad-amiri"
+          target="_blank"
+          rel="noopener noreferrer"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -43,7 +45,7 @@ export default function Contact() {
           whileTap={{ scale: 0.98 }}
         >
           <Mail size={20} />
-          Contact Me
+          Contact Me on GitHub
           <ArrowUpRight size={20} />
         </motion.a>
 
