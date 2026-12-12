@@ -41,7 +41,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.4, ease: "easeOut" }}
             className="text-2xl md:text-3xl text-gray-300 font-medium mb-6"
           >
-            Junior Full-Stack Developer
+            Full-Stack Developer
           </motion.h2>
 
           <motion.p
